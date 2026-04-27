@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="chainGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="goodGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="badGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f87171"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+    <linearGradient id="docGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" fill="url(#bg)" rx="12"/>
+
+  <!-- Grid pattern -->
+  <g opacity="0.05" stroke="#94a3b8" stroke-width="0.5">
+    <line x1="0" y1="40" x2="1200" y2="40"/>
+    <line x1="0" y1="80" x2="1200" y2="80"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="160" x2="1200" y2="160"/>
+    <line x1="0" y1="200" x2="1200" y2="200"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="0" y1="280" x2="1200" y2="280"/>
+    <line x1="120" y1="0" x2="120" y2="320"/>
+    <line x1="240" y1="0" x2="240" y2="320"/>
+    <line x1="360" y1="0" x2="360" y2="320"/>
+    <line x1="480" y1="0" x2="480" y2="320"/>
+    <line x1="600" y1="0" x2="600" y2="320"/>
+    <line x1="720" y1="0" x2="720" y2="320"/>
+    <line x1="840" y1="0" x2="840" y2="320"/>
+    <line x1="960" y1="0" x2="960" y2="320"/>
+    <line x1="1080" y1="0" x2="1080" y2="320"/>
+  </g>
+
+  <!-- Document icon (left side) -->
+  <g transform="translate(80, 70)">
+    <!-- Document body -->
+    <rect x="0" y="0" width="90" height="115" rx="6" fill="none" stroke="url(#docGrad)" stroke-width="3"/>
+    <!-- Dog ear -->
+    <path d="M 65 0 L 90 25 L 65 25 Z" fill="url(#docGrad)" opacity="0.3"/>
+    <!-- Lines representing text -->
+    <line x1="15" y1="40" x2="75" y2="40" stroke="url(#docGrad)" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+    <line x1="15" y1="55" x2="65" y2="55" stroke="url(#docGrad)" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+    <line x1="15" y1="70" x2="70" y2="70" stroke="url(#docGrad)" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+    <line x1="15" y1="85" x2="50" y2="85" stroke="url(#docGrad)" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+
+    <!-- Checkmark (good link) -->
+    <circle cx="78" cy="40" r="10" fill="url(#goodGrad)" opacity="0.9"/>
+    <path d="M 73 40 L 76 43 L 84 36" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- X mark (broken link) -->
+    <circle cx="62" cy="85" r="10" fill="url(#badGrad)" opacity="0.9"/>
+    <path d="M 58 81 L 66 89 M 66 81 L 58 89" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Chain link icon (center-left) -->
+  <g transform="translate(270, 80)">
+    <!-- Top link of chain -->
+    <rect x="15" y="5" width="70" height="40" rx="20" fill="none" stroke="url(#chainGrad)" stroke-width="4"/>
+    <!-- Bottom link of chain -->
+    <rect x="15" y="55" width="70" height="40" rx="20" fill="none" stroke="url(#chainGrad)" stroke-width="4"/>
+    <!-- Connection -->
+    <line x1="35" y1="45" x2="35" y2="55" stroke="url(#chainGrad)" stroke-width="3"/>
+    <line x1="65" y1="45" x2="65" y2="55" stroke="url(#chainGrad)" stroke-width="3"/>
+    <!-- Broken gap highlight -->
+    <line x1="35" y1="48" x2="35" y2="52" stroke="url(#badGrad)" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Title -->
+  <text x="440" y="130" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="52" font-weight="bold" fill="#f1f5f9">
+    mdlinkcheck
+  </text>
+
+  <!-- Subtitle -->
+  <text x="440" y="170" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="20" fill="#94a3b8">
+    Markdown Link Checker -- local files, images, anchors, wikilinks
+  </text>
+
+  <!-- Feature pills -->
+  <g transform="translate(440, 195)">
+    <!-- Local files -->
+    <g>
+      <rect x="0" y="0" width="115" height="30" rx="15" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1"/>
+      <path d="M 14 8 L 14 22 L 26 22 L 26 12 L 22 8 Z" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+      <text x="32" y="20" font-family="'Segoe UI',system-ui,sans-serif" font-size="13" fill="#38bdf8">local files</text>
+    </g>
+    <!-- Images -->
+    <g transform="translate(125, 0)">
+      <rect x="0" y="0" width="90" height="30" rx="15" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1"/>
+      <rect x="10" y="8" width="16" height="14" rx="2" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+      <circle cx="16" cy="13" r="3" fill="#38bdf8"/>
+      <text x="32" y="20" font-family="'Segoe UI',system-ui,sans-serif" font-size="13" fill="#38bdf8">images</text>
+    </g>
+    <!-- Anchors -->
+    <g transform="translate(225, 0)">
+      <rect x="0" y="0" width="100" height="30" rx="15" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1"/>
+      <text x="12" y="20" font-family="'Segoe UI',system-ui,sans-serif" font-size="14" font-weight="bold" fill="#38bdf8">#</text>
+      <text x="28" y="20" font-family="'Segoe UI',system-ui,sans-serif" font-size="13" fill="#38bdf8">anchors</text>
+    </g>
+    <!-- Wikilinks -->
+    <g transform="translate(335, 0)">
+      <rect x="0" y="0" width="110" height="30" rx="15" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1"/>
+      <text x="10" y="20" font-family="'Segoe UI',system-ui,sans-serif" font-size="14" font-weight="bold" fill="#38bdf8">[[</text>
+      <text x="30" y="20" font-family="'Segoe UI',system-ui,sans-serif" font-size="13" fill="#38bdf8">wikilinks</text>
+      <text x="93" y="20" font-family="'Segoe UI',system-ui,sans-serif" font-size="14" font-weight="bold" fill="#38bdf8">]]</text>
+    </g>
+  </g>
+
+  <!-- Decorative dots -->
+  <circle cx="1100" cy="50" r="3" fill="#38bdf8" opacity="0.3"/>
+  <circle cx="1060" cy="80" r="2" fill="#34d399" opacity="0.3"/>
+  <circle cx="1130" cy="100" r="4" fill="#a78bfa" opacity="0.2"/>
+  <circle cx="1080" cy="270" r="3" fill="#38bdf8" opacity="0.2"/>
+  <circle cx="1140" cy="240" r="2" fill="#34d399" opacity="0.3"/>
+  <circle cx="1050" cy="260" r="2.5" fill="#f87171" opacity="0.2"/>
+
+  <!-- Bottom accent line -->
+  <line x1="0" y1="316" x2="1200" y2="316" stroke="url(#chainGrad)" stroke-width="2" opacity="0.5"/>
+</svg>
